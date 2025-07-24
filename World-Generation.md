@@ -2,7 +2,7 @@
 
 The world of TerraFirmaCraft is divided into large continents - landmasses many kilometers wide and separated by oceans. In these, you may find vast ranges of mountains, rivers flowing from the centers of continents to the coast, and many other environments. The flora and fauna found in the world also vary with the local climate, which varies in turn with latitude and longitude.
 
-![]( https://raw.githubusercontent.com/Therighthon/TFCWiki/refs/heads/main/world.png)
+![]( https://raw.githubusercontent.com/Therighthon/TFCWiki/refs/heads/main/worldgen/world.png)
 
 A typical TFC world viewed at a large scale. Note the desert in the far east and the snow-covered north.
 
@@ -11,7 +11,7 @@ A typical TFC world viewed at a large scale. Note the desert in the far east and
 ## Rock Layers
 The world is also divided up into different types of Rock. Rock regions can be over a kilometer across, and there will usually be two or three different rock layers under your feet at all times. As different ores are found in different rock types, locating specific rock types can be very important for finding resources such as [Ores](https://terrafirmacraft.github.io/Field-Guide/en_us/the_world/ores_and_minerals.html), which will often only appear in certain rock types.
 
-![]( https://raw.githubusercontent.com/Therighthon/TFCWiki/refs/heads/main/strata.png)
+![]( https://raw.githubusercontent.com/Therighthon/TFCWiki/refs/heads/main/worldgen/strata.png)
 
 The cross-section of a TFC world
 
